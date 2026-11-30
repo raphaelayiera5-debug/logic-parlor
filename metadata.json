@@ -1,0 +1,6 @@
+{
+  "name": "FormatGrid",
+  "description": "Multi-format campaign creative studio for generating matching launch visuals across exact aspect ratios (9:16 story, 1:1 feed, 16:9 web banner, and custom formats).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f6f4ef;
+    color: #1e293b;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  html.game-night body {
+    background-color: #070a0f;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* High-Contrast Dark Theme for Game Night */
+@layer utilities {
+  .game-night .bg-\[\#F6F4EF\],
+  .game-night .bg-\[\#F6F4EF\]\/40,
+  .game-night .bg-\[\#F6F4EF\]\/60,
+  .game-night .bg-\[\#F6F4EF\]\/70 {
+    background-color: #070a0f;
+  }
+
+  .game-night .bg-white,
+  .game-night .bg-white\/95,
+  .game-night .bg-white\/85 {
+    background-color: #111824;
+  }
+
+  .game-night .gn-swatch {
+    background-color: #ffffff !important;
+  }
+
+  .game-night .bg-\[\#EAE6DC\],
+  .game-night .bg-\[\#EAE6DC\]\/60 {
+    background-color: #1b2536;
+  }
+
+  /* Selected segmented pill inside #EAE6DC wells */
+  .game-night .bg-\[\#EAE6DC\] .bg-white {
+    background-color: #29384f;
+  }
+
+  .game-night .hover\:bg-\[\#EAE6DC\]:hover,
+  .game-night .hover\:bg-\[\#EAE6DC\]\/60:hover {
+    background-color: #253349;
+  }
+
+  .game-night .bg-slate-900 {
+    background-color: #1e293b;
+    border-color: #475569;
+  }
+
+  .game-night .hover\:bg-slate-800:hover {
+    background-color: #334155;
+  }
+
+  .game-night .bg-emerald-800 {
+    background-color: #059669;
+    border-color: #10b981;
+  }
+
+  .game-night .hover\:bg-emerald-900:hover {
+    background-color: #10b981;
+  }
+
+  .game-night .bg-emerald-50,
+  .game-night .bg-emerald-50\/70 {
+    background-color: rgba(16, 185, 129, 0.16);
+  }
+
+  .game-night .hover\:bg-emerald-100:hover,
+  .game-night .hover\:bg-emerald-50\/70:hover,
+  .game-night .hover\:bg-emerald-50:hover {
+    background-color: rgba(16, 185, 129, 0.25);
+  }
+
+  .game-night .bg-amber-50 {
+    background-color: rgba(245, 158, 11, 0.16);
+  }
+
+  .game-night .bg-yellow-50 {
+    background-color: rgba(234, 179, 8, 0.16);
+  }
+
+  .game-night .bg-rose-50 {
+    background-color: rgba(244, 63, 94, 0.18);
+  }
+
+  .game-night .bg-slate-100 {
+    background-color: #1e293b;
+  }
+
+  .game-night .border-slate-200,
+  .game-night .border-slate-200\/80,
+  .game-night .border-slate-200\/90 {
+    border-color: #29364d;
+  }
+
+  .game-night .border-slate-100 {
+    border-color: #1e293b;
+  }
+
+  .game-night .border-slate-300 {
+    border-color: #3b4c68;
+  }
+
+  .game-night .divide-slate-100 > :not(:last-child),
+  .game-night .divide-slate-200 > :not(:last-child),
+  .game-night .divide-slate-200\/70 > :not(:last-child) {
+    border-color: #243146;
+  }
+
+  .game-night .border-emerald-200,
+  .game-night .border-emerald-300 {
+    border-color: rgba(16, 185, 129, 0.48);
+  }
+
+  .game-night .border-amber-200,
+  .game-night .border-yellow-300 {
+    border-color: rgba(245, 158, 11, 0.45);
+  }
+
+  .game-night .text-slate-900,
+  .game-night .text-slate-800 {
+    color: #f8fafc;
+  }
+
+  .game-night .text-slate-700 {
+    color: #e2e8f0;
+  }
+
+  .game-night .text-slate-600 {
+    color: #cbd5e1;
+  }
+
+  .game-night .text-slate-500 {
+    color: #94a3b8;
+  }
+
+  .game-night .text-slate-400 {
+    color: #7c8da6;
+  }
+
+  .game-night .hover\:text-slate-900:hover,
+  .game-night .hover\:text-slate-800:hover,
+  .game-night .hover\:text-slate-700:hover {
+    color: #ffffff;
+  }
+
+  .game-night .text-emerald-800,
+  .game-night .text-emerald-900,
+  .game-night .text-emerald-950 {
+    color: #34d399;
+  }
+
+  .game-night .text-amber-700,
+  .game-night .text-amber-800,
+  .game-night .text-amber-900,
+  .game-night .text-yellow-900 {
+    color: #fbbf24;
+  }
+
+  .game-night .text-rose-900 {
+    color: #fda4af;
+  }
+
+  .game-night .bg-slate-800 {
+    background-color: #475569;
+  }
+
+  .game-night .bg-slate-200 {
+    background-color: #1e293b;
+  }
+
+  .game-night .ring-slate-900 {
+    --tw-ring-color: #34d399;
+    --tw-ring-offset-color: #111824;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
